@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!requirements-challenge.lock
+!run_challenge.py
+!src/
+!src/challenge/
+!src/challenge/**
+!tests/
+!tests/challenge/
+!tests/challenge/**
+**/__pycache__/
+**/*.pyc

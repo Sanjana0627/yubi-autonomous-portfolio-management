@@ -1,0 +1,6 @@
+.PHONY: run test
+run:
+	docker build -t yubi-portfolio .
+	docker run --rm yubi-portfolio
+test:
+	python -m unittest discover -s tests/challenge -v

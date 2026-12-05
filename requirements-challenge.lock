@@ -1,0 +1,2 @@
+# Offline challenge runtime and tests use only Python's standard library.
+# Optional historical data acquisition uses the upstream environment, not this image.
