@@ -2,7 +2,7 @@
 Candidate Name: B Sanjana
 Institution & Roll Identifier: VIT Chennai | 23BAI1129
 GitHub Repository Link: https://github.com/Sanjana0627/yubi-autonomous-portfolio-management
-Target Commit Hash: fe28b5cfae718405afed3952db53f2c3b703f30b
+Target Commit Hash: e636a0bff294cff7facac82927bffe2a26ecd5f7
 ## 1. Problem Definition
 Manage 50 separate client portfolios autonomously over two simulated years, respecting configurable investment suitability and portfolio limits. Demonstrate safety through independent transaction verification and stress testing, while maintaining meaningful trading activity and reproducible execution.
 
